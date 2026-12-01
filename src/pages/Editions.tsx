@@ -38,7 +38,7 @@ export function Editions() {
           Editions
         </h1>
         <p className="mt-2 text-xs leading-6 text-gray-400 sm:text-sm">
-          Take a look back at previous editions of AEWT! Every year,
+          Take a look back at previous editions of AEWT! Every edition,
           the event is held at a different international university.
         </p>
       </div>
