@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import logo from "../assets/images/logo.png";
+import logo from "../assets/images/logo.svg";
 
 export function Footer() {
   return (
@@ -15,7 +15,7 @@ export function Footer() {
           <img
               src={logo}
               alt="AEWT Logo"
-              className="h-10 w-10 shrink-0 rounded-full border-[3px] border-[#ae1a20] object-cover"
+              className="h-10 w-10 shrink-0 rounded-full object-cover"
             />
           <div className="flex flex-col">
             <span className="whitespace-nowrap text-base font-black uppercase leading-none tracking-[0.08em] text-white">
