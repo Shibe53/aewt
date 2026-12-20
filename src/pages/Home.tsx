@@ -1,7 +1,7 @@
 import { HomeHeader } from "../components/HomeHeader";
 
 const homepageImages = import.meta.glob<string>(
-  "../assets/images/homepage/*.{png,jpg,jpeg,webp,avif}",
+  "../assets/images/homepage/*.{png,jpg,JPG,jpeg,webp,avif}",
   {
     eager: true,
     query: "?url",
@@ -35,7 +35,7 @@ const sections = [
     photo: getPhoto("activities.jpg"),
     alt: "",
     photoCredit: "Thomas Zeng",
-    text: "AEWT's main event is the Esports Tournament, where participants come together to compete and test their skills in various games. Alongside the tournament, teams also engage in the academic side of esports through challenges that combine creativity and critical thinking, as well as honing their business, game design and debate skills.",
+    text: "AEWT hosts two main events. In the first, teams engage in the academic side of esports through challenges that combine creativity and critical thinking, as well as honing their business, game design and debate skills. Second is the Esports Tournament, where participants come together to compete and test their skills in various competitive games.",
   },
   {
     title: "Explore Eindhoven",
@@ -43,7 +43,7 @@ const sections = [
     photo: getPhoto("eindhoven.jpg"),
     alt: "",
     photoCredit: "Brainport Eindhoven",
-    text: "Discover Eindhoven, the city hosting this year's edition of AEWT. Known for its innovative and creative technology, Eindhoven has plenty to offer beyond the tournament itself. During downtime between activities, each team can easily explore the city's landmarks using easily accessible public transportation.",
+    text: "Discover Eindhoven, the city hosting this year's edition of AEWT. Known for its innovative and creative technology, Eindhoven has plenty to offer beyond the tournament itself. During downtime between activities, each team can freely explore the city's landmarks using easily accessible public transportation.",
   },
 ];
 
