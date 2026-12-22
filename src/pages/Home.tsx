@@ -18,7 +18,7 @@ const sections = [
     color: "#ae1a20",
     photo: getPhoto("academic_esports.jpg"),
     alt: "",
-    photoCredit: "Thomas Zeng",
+    photoCredit: "Tony Bergholtz",
     text: "Academic Esports integrates competitive gaming with education, research, and innovation. It uses gameful, human-centered, and design-driven learning to foster creativity, collaboration, and critical thinking. Esports is framed as a laboratory for developing transferable skills and intercultural competence."
   },
   {
