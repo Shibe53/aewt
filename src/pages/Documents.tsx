@@ -1,6 +1,11 @@
+type DownloadStatus =
+  | { type: "new" }
+  | { type: "updated"; date: string };
+
 type DownloadFile = {
   name: string;
   file: string;
+  status: DownloadStatus;
 };
 
 type DownloadSection = {
@@ -11,57 +16,41 @@ type DownloadSection = {
 
 const downloadSections: DownloadSection[] = [
   {
-    title: "Business Case",
+    title: "Rules",
     color: "#ae1a20",
     downloads: [
       {
-        name: "Business Case Rulebook",
-        file: "",
+        name: "Full Rulebook",
+        file: "/downloads/rulebook.pdf",
+        status: { type: "new" },
       },
     ],
   },
-  {
-    title: "Academic Event",
-    color: "#6c0287",
-    downloads: [
-      {
-        name: "Academic Rulebook",
-        file: "",
-      },
-    ],
-  },
-  {
-    title: "Gaming Tournament",
-    color: "#ae1a20",
-    downloads: [
-      {
-        name: "Tournament Rulebook",
-        file: "",
-      },
-    ],
-  },
-  {
+  /*{
     title: "Other Information",
     color: "#6c0287",
     downloads: [
       {
-        name: "Useful Information about the NL",
+        name: "Useful Information about the Netherlands",
         file: "",
+        status: { type: "updated", date: "January 2026" },
       },
     ],
-  },
+  },*/
 ];
 
-export function Info() {
+export function Docs() {
   return (
     <main className="min-h-screen w-full bg-black text-white">
       {/* Heading */}
       <div className="w-full px-5 pb-8 pt-6 sm:px-8 lg:px-16 lg:pt-8 xl:px-20">
         <h1 className="text-3xl font-black tracking-tight text-white sm:text-4xl">
-          Information
+          Documents
         </h1>
         <p className="mt-2 text-xs leading-6 text-gray-400 sm:text-sm">
-          All of the information necessary for AEWT smth smth
+          Interested or participating in AEWT? Here is everything that you need to know and be aware of for this year's edition!
+          <br/><br/>
+          This page will be updated with more information as the event draws closer, so make sure to keep an eye out for any new documents!
         </p>
       </div>
       <div className="flex w-full flex-col px-5 pb-16 sm:px-8 lg:px-16 xl:px-20">
@@ -116,21 +105,33 @@ export function Info() {
                         />
                       </svg>
                     </div>
-                    <div>
-                      <p className="text-xs font-semibold text-white sm:text-sm">
+                    <div className="flex flex-wrap items-baseline gap-x-5">
+                      <p className="text-sm font-semibold text-white sm:text-m">
                         {item.name}
                       </p>
+                      {item.status.type === "new" ? (
+                        <span className="text-[rgba(250,204,21,0.95)] text-[12px] font-bold uppercase tracking-wider">
+                          New
+                        </span>
+                      ) : (
+                        <span className="text-[11px] font-medium text-gray-500">
+                          Last updated: {item.status.date}
+                        </span>
+                      )}
                     </div>
-
                   </div>
                   {/* Download link */}
                   <a
                     href={item.file}
-                    download
-                    className="inline-flex shrink-0 cursor-pointer items-center gap-2 text-xs font-semibold transition-opacity hover:opacity-70 sm:ml-4"
-                    style={{ color: section.color }}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex shrink-0 cursor-pointer items-center gap-2 rounded-md border px-3 py-2 text-xs font-semibold text-[var(--accent-color)] transition-colors duration-300 hover:bg-[var(--accent-color)] hover:text-black sm:ml-4"
+                    style={{
+                      "--accent-color": section.color,
+                      borderColor: `${section.color}80`,
+                    } as React.CSSProperties}
                   >
-                    Download PDF
+                    Download
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       viewBox="0 0 24 24"

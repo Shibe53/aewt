@@ -57,21 +57,21 @@ export function HomeHeader() {
       }}
     >
       {/* Purple rectangle */}
-<div
-  aria-hidden="true"
-  className="pointer-events-none absolute -left-[18%] -top-[12%] z-0 h-[66%] w-[66%] bg-[#6c0287]
-    [clip-path:polygon(0_0,100%_0,58%_88%,0_75%)]
-    sm:-left-[12%] sm:-top-[20%] sm:h-[75%] sm:w-[65%]
-    sm:[clip-path:polygon(0_0,100%_0,65%_100%,0_45%)]"
-/>
-      {/* Red rectangle */}
-<div
-  aria-hidden="true"
-  className="pointer-events-none absolute -right-[18%] -top-[12%] z-0 h-[66%] w-[66%] bg-[#ae1a20]
-    [clip-path:polygon(0_0,100%_0,100%_75%,42%_88%)]
-    sm:-right-[12%] sm:-top-[20%] sm:h-[75%] sm:w-[65%]
-    sm:[clip-path:polygon(0_0,100%_0,100%_45%,35%_100%)]"
-/>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-[18%] -top-[12%] z-0 h-[66%] w-[66%] bg-[#6c0287]
+          [clip-path:polygon(0_0,100%_0,58%_88%,0_75%)]
+          sm:-left-[12%] sm:-top-[20%] sm:h-[75%] sm:w-[65%]
+          sm:[clip-path:polygon(0_0,100%_0,65%_100%,0_45%)]"
+      />
+            {/* Red rectangle */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-[18%] -top-[12%] z-0 h-[66%] w-[66%] bg-[#ae1a20]
+          [clip-path:polygon(0_0,100%_0,100%_75%,42%_88%)]
+          sm:-right-[12%] sm:-top-[20%] sm:h-[75%] sm:w-[65%]
+          sm:[clip-path:polygon(0_0,100%_0,100%_45%,35%_100%)]"
+      />
       <div
         className="relative z-20 mx-auto flex h-full w-full flex-col items-center justify-center px-4 text-center"
         style={{
